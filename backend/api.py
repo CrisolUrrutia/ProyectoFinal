@@ -14,6 +14,9 @@ import os
 import time
 import uuid
 
+os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "2"
+
 from flask import Flask, jsonify, request
 
 import monitor as mon
@@ -26,8 +29,7 @@ MAX_IMG_BYTES = 5 * 1024 * 1024
 MAX_MSG_CHARS = 500
 VERSION = "1.0.0"
 
-os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
-os.environ["TF_CPP_MIN_LOG_LEVEL"] = "2"
+
 
 def create_app(vision="auto", clasificador=None, kb=None, monitor=None, api_key=None, historial=None):
     """Fábrica de la app. Los parámetros permiten inyectar dependencias en las pruebas."""
