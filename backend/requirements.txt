@@ -7,7 +7,7 @@ pillow>=10.0
 nltk>=3.8
 matplotlib>=3.8
 seaborn>=0.13
-
+gunicorn>=22.0
 tensorflow>=2.15
 
 # tensorflow verificar si se debe ejecutar ya que los pesos se importan
