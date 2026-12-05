@@ -1,0 +1,13 @@
+flask>=3.0
+scikit-learn>=1.4
+joblib>=1.3
+pandas>=2.0
+numpy>=1.26
+pillow>=10.0
+nltk>=3.8
+matplotlib>=3.8
+seaborn>=0.13
+
+tensorflow>=2.15
+
+# tensorflow verificar si se debe ejecutar ya que los pesos se importan

@@ -1,0 +1,75 @@
+{
+ "categorias": {
+  "Comida": {
+   "n": 14776,
+   "promedio": 15.671948429886303,
+   "mediana": 15.69,
+   "min": 5.23,
+   "max": 26.15
+  },
+  "Cosmeticos": {
+   "n": 15097,
+   "promedio": 122.44862555474597,
+   "mediana": 121.98,
+   "min": 40.66,
+   "max": 203.3
+  },
+  "Juguete": {
+   "n": 10087,
+   "promedio": 107.73318528799446,
+   "mediana": 107.52,
+   "min": 35.84,
+   "max": 179.2
+  },
+  "Libros": {
+   "n": 4981,
+   "promedio": 45.56862075888375,
+   "mediana": 45.45,
+   "min": 15.15,
+   "max": 75.75
+  },
+  "Ropa": {
+   "n": 34487,
+   "promedio": 901.0840212253893,
+   "mediana": 900.24,
+   "min": 300.08,
+   "max": 1500.4
+  },
+  "Souvenir": {
+   "n": 4999,
+   "promedio": 34.894344868973796,
+   "mediana": 35.19,
+   "min": 11.73,
+   "max": 58.65
+  },
+  "Tecnologia": {
+   "n": 4996,
+   "promedio": 3156.935548438751,
+   "mediana": 3150.0,
+   "min": 1050.0,
+   "max": 5250.0
+  },
+  "Zapatos": {
+   "n": 10034,
+   "promedio": 1807.3885678692443,
+   "mediana": 1800.51,
+   "min": 600.17,
+   "max": 3000.85
+  }
+ },
+ "sucursales": [
+  "Istinye Park",
+  "Kanyon",
+  "Mall of Istanbul",
+  "Metrocity",
+  "Metropol AVM",
+  "Viaport Outlet",
+  "Zorlu Center"
+ ],
+ "metodos_pago": [
+  "Efectivo",
+  "TarjetaCredito",
+  "TarjetaDebito"
+ ],
+ "registros": 99457
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+backend/logs/
+backend/models/*.h5
+backend/models/*.keras
+*.zip
+.streamlit/secrets.toml
+backend/data/historial.db*
+backend/data/por_etiquetar.csv
+
+.env
+.DS_Store
+imagenes/
+*.weights.h5
