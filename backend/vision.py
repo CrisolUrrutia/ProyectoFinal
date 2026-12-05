@@ -4,8 +4,6 @@ import io
 import json
 import os
 
-os.environ.setdefault("CUDA_VISIBLE_DEVICES", "-1")
-
 BASE = os.path.dirname(os.path.abspath(__file__))
 RUTA_PESOS = os.environ.get("CNN_WEIGHTS", os.path.join(BASE, "models", "resnet50_final.weights.h5"))
 RUTA_CLASES = os.environ.get("CNN_CLASSES", os.path.join(BASE, "models", "clases_imagenes.json"))
