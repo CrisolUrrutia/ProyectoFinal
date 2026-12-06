@@ -60,8 +60,8 @@ B) Alternativa temporal con Google Colab + Cloudflare Tunnel
 3. Las URLs de quick tunnel cambian cada vez que se reinicia cloudflared, por lo que es necesario actualizar el secret API_URL en Streamlit.
 
 C) Frontend en Streamlit Community Cloud
-1. Crea la aplicación en https://share.streamlit.io apuntando a frontend/app.py.
-2. En Settings -> Secrets, configura la URL de tu backend y tu clave:
+1. Se creo la aplicación en https://share.streamlit.io apuntando a frontend/app.py.
+2. En Settings -> Secrets, se configuro  URL de  backend y  clave:
 
 API_URL = "https://asistente-tiendas-api.onrender.com"
 API_KEY = "claveapikey"
