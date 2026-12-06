@@ -1,0 +1,23 @@
+texto,intencion,predicha,confianza,correcto
+cuanto cuesta enviar un paquete,fuera_de_alcance,consultar_precio_categoria,0.55,False
+kuanto cuesta la ropa,consultar_precio_categoria,consultar_precio_categoria,0.83,True
+presio de zapatos,consultar_precio_categoria,consultar_precio_categoria,0.72,True
+aceptan bitcoin,fuera_de_alcance,consultar_metodos_pago,0.49,False
+cuanto vale una laptop,consultar_precio_categoria,consultar_precio_categoria,0.69,True
+donde pago mi recibo de luz,fuera_de_alcance,consultar_metodos_pago,0.43,False
+en que lugares venden,consultar_sucursales,consultar_categorias,0.75,False
+gracias por la informacion,despedida,despedida,0.76,True
+buenas tardes quiero saber precios,saludo,saludo,0.57,True
+pago con tarjeta,consultar_metodos_pago,consultar_metodos_pago,0.77,True
+subo una foto de unos tenis,identificar_producto_imagen,identificar_producto_imagen,0.72,True
+que producto es este,identificar_producto_imagen,consultar_categorias,0.3,False
+tienen ofertas de zapatos,fuera_de_alcance,consultar_categorias,0.67,False
+cual es el costo promedio de juguetes,consultar_precio_categoria,consultar_precio_categoria,0.65,True
+direccion de sus tiendas,consultar_sucursales,consultar_sucursales,0.5,True
+hasta luego y gracias,despedida,despedida,0.85,True
+ola buen dia,saludo,saludo,0.75,True
+puedo pagar a meses sin intereses,fuera_de_alcance,consultar_metodos_pago,0.66,False
+analiza la foto que te envie,identificar_producto_imagen,identificar_producto_imagen,0.75,True
+metodos de pago aceptados,consultar_metodos_pago,consultar_metodos_pago,0.9,True
+garcias,despedida,despedida,0.8,True
+grasias por todo,despedida,despedida,0.84,True

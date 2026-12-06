@@ -1,0 +1,107 @@
+texto,intencion,fuente,predicha,confianza
+Cuánto cuesta,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+Quue precio tiene?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+"hola, ehnj que rangos de precios tienes la ropa?",consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.68
+X cuanto cuesta la falda?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+Precio,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.65
+Cuáles es el Precio de la ropa,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.75
+Indícame precio de la ropa,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.79
+"Que precio tiene esta blusa, falda, pantalón, etcetera?",consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.75
+¿cual es el precio de esta prenda por favor?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.62
+en cuanto el 501,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.5
+Cuánto cuesta esa playera blanca con líneas azules?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.72
+Cuál es el precio de esa playera azul?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.62
+Qué precio tiene este artículo,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+Cuánto cuestan los zapatos rojos modelo 2345?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.85
+me puedes pasar el precio de los zapatos cafe,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.78
+Cuánto cuesta el libro?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.85
+Precio de libro Harry Potter,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.72
+Dime el precio de los zapato,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.72
+Quiero saber el precio de los zapatos,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+Que precio tiene este libro?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.77
+"Hola, me interesa saber el precio de estos zapatos flexi talla 27 de hombre, también de este libro crepúsculo parte 1 y el $ también de este loción coach man.",consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.5
+cuanto cuesta el santal 33,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.71
+Cuánto cuestan esos zapatos? Cuál es el precio del libro? Ese perfume cuánto cuesta?,consultar_precio_categoria,formulario_companeros,consultar_precio_categoria,0.96
+Formas de pago disponible,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.76
+Aceptan tarjeta?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.7
+se peude pagar con tarjeta o paypal?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.81
+Podría pagar con tarjeta,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.77
+Cuáles el el método de pago,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.74
+Aceptas pagos con tarjeta o solo efectivo?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.92
+"Acepta pago con tarjeta, o efectivo",consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.92
+¿CUales formas de pago reciben?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.76
+"Aceptas pago con tarjeta? Y si sí, también meses sin intereses? O solo es pago de contado?",consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.91
+aceptas vales?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.45
+Aceptan pago con tarjeta? Que formas de pago aceptan?,consultar_metodos_pago,formulario_companeros,consultar_metodos_pago,0.98
+Dónde se encuentran,consultar_sucursales,formulario_companeros,consultar_sucursales,0.69
+En donde hay sucursales?,consultar_sucursales,formulario_companeros,consultar_sucursales,0.7
+Ubicación de liverpool,consultar_sucursales,formulario_companeros,consultar_sucursales,0.62
+Centos comercial cercano,consultar_sucursales,formulario_companeros,consultar_sucursales,0.74
+Dime las tiendas o centro comerciales,consultar_sucursales,formulario_companeros,consultar_sucursales,0.83
+Existe sucursal de Miniso en Galerias Monterrey?,consultar_sucursales,formulario_companeros,consultar_sucursales,0.6
+Dime en qué plazas comerciales hay tiendas departamentales,consultar_sucursales,formulario_companeros,consultar_sucursales,0.8
+En qué plazas comerciales existen tiendas de ropa,consultar_sucursales,formulario_companeros,consultar_sucursales,0.8
+ME puedes decir que tiendas disponibles estan en los centros comerciales cerca de mi,consultar_sucursales,formulario_companeros,consultar_sucursales,0.8
+"Hola!! Busco una camisa que solo está disponible en H&M, me ubico por la zona sur de Mty, podrías decirme cuáles tiendas me quedan más cerquitas por favor?",consultar_sucursales,formulario_companeros,consultar_sucursales,0.76
+en donde puedo encontrar una levis,consultar_sucursales,formulario_companeros,fuera_de_alcance,0.5
+En cual plaza hay una tienda de X marca?,consultar_sucursales,formulario_companeros,consultar_sucursales,0.71
+Qué productos venden,consultar_categorias,formulario_companeros,consultar_categorias,0.84
+Tienen algún catálogo?,consultar_categorias,formulario_companeros,consultar_categorias,0.54
+Me podría proporcionar información de los productos que manejan,consultar_categorias,formulario_companeros,consultar_categorias,0.76
+Que productos manejas,consultar_categorias,formulario_companeros,consultar_categorias,0.78
+Cual es el giro de esta tienda?,consultar_categorias,formulario_companeros,consultar_sucursales,0.53
+Dime qué productos son los que venden en este lugar,consultar_categorias,formulario_companeros,consultar_categorias,0.83
+Quiero saber que productos son los que venden,consultar_categorias,formulario_companeros,consultar_categorias,0.81
+que productos encuentro en esa tienda,consultar_categorias,formulario_companeros,consultar_sucursales,0.65
+"Hola, estoy buscando tal producto, pero me interesa saber qué otros productos tienen disponibles…",consultar_categorias,formulario_companeros,consultar_categorias,0.53
+Que venden? Que productos hay en esa tienda?,consultar_categorias,formulario_companeros,consultar_categorias,0.8
+Si te mando foto puedes darme información,identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.76
+Tendrán el siguiente producto en existencia?,fuera_de_alcance,formulario_companeros,consultar_categorias,0.3
+"hola, me puedes decir que producto es etse y si lo tienes en existencia?",identificar_producto_imagen,formulario_companeros,consultar_categorias,0.43
+Me podrías decirme que que objeto es y para que se utiliza,identificar_producto_imagen,formulario_companeros,fuera_de_alcance,0.33
+Información de tal producto,identificar_producto_imagen,formulario_companeros,saludo,0.58
+Tengo esta foto y no sé que producto es,identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.79
+Para que sirve este producto?,identificar_producto_imagen,formulario_companeros,consultar_categorias,0.3
+Te enviaré una foto del producto para que me expliques todo sobre el producto,identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.83
+Le tomaré una foto al producto para que me digas que es,identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.84
+"Hola, estoy buscando tal producto (Reloj) se lo vi a un amigo y solo tengo esta foto, es touch también es marca Apple y es un tamaño mediano, te comparto esta foto por si logras decirme qué modelo es y donde puedo conseguirlo, al igual que donde está más barato, gracias!!",identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.77
+ando buscando el producto de la imagen anexa,identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.8
+"Te voy a mandar una foto, dime qué es",identificar_producto_imagen,formulario_companeros,identificar_producto_imagen,0.76
+"hola, buen dia",saludo,formulario_companeros,saludo,0.88
+Hola como te puedo apoyar?,saludo,formulario_companeros,saludo,0.81
+"Hola!! buenas tardes, noches",saludo,formulario_companeros,saludo,0.93
+"Buenas, hola",saludo,formulario_companeros,saludo,0.89
+Que amable gracias Bendiciones,despedida,formulario_companeros,despedida,0.8
+Muchas gracias por su información,despedida,formulario_companeros,despedida,0.81
+Muchas gracias por tu ayuda,despedida,formulario_companeros,despedida,0.86
+Te agradezco la explicación,despedida,formulario_companeros,fuera_de_alcance,0.35
+"Gracias!, bye",despedida,formulario_companeros,despedida,0.85
+Graciaaaas,despedida,formulario_companeros,despedida,0.8
+Contacto de servicio al cliente,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.35
+Me puede informar sobre el horario de atención para una devolución?,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.56
+"hola, me puedes pasar el horario de la tienda?",fuera_de_alcance,formulario_companeros,saludo,0.66
+Puedo devolver el producto que compré?,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.4
+Me puedes proporcionar el horario que manejan,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.41
+Requiero saben el horario de atención de la tienda,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.4
+"Deseo devolver esta blusa, me puedes decir el proceso?",fuera_de_alcance,formulario_companeros,identificar_producto_imagen,0.47
+Dame el horario de la tienda ya que regresaré el producto y requiero una factura,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.53
+Dime cómo devolver un producto y quiero pedir una factura como debo solicitarla,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.52
+Proporcionar el proceso de devolucion de tal tienda,fuera_de_alcance,formulario_companeros,saludo,0.47
+"Compré esta playera en línea pero no me quedó, me gustaría devolverla, donde puedo llevarla y en qué horario de atención de la tienda?. Compré 100 mil pesos de mercancía me gustaría facturar te comparto mis datos fiscales junto con mi correo electrónico, muchas gracias.",fuera_de_alcance,formulario_companeros,consultar_sucursales,0.37
+anexo datos para el envio de factura.,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.61
+Necesito devolver esta compra.,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.58
+Necesito facturar,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.62
+En qué horario atienden?,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.54
+Tienen disponible todo lo que se ve en la página,fuera_de_alcance,formulario_companeros,consultar_metodos_pago,0.49
+Que promociones tienen?,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.41
+en que tallas tienes los tennis?,fuera_de_alcance,formulario_companeros,consultar_categorias,0.55
+Ya tienes mucho tiempo con la tienda?,fuera_de_alcance,formulario_companeros,consultar_sucursales,0.39
+Cómo se catalogan en calidad de sus productos,fuera_de_alcance,formulario_companeros,consultar_categorias,0.31
+Que descuentos tienen,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.41
+Tienes buzón de sugerencias?,fuera_de_alcance,formulario_companeros,consultar_categorias,0.55
+Cuantas prendas existen de cierto producto,fuera_de_alcance,formulario_companeros,consultar_precio_categoria,0.52
+El horario que maneja la tienda,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.39
+Me puedes decir horarios y sucursales de tal tienda,consultar_sucursales,formulario_companeros,consultar_sucursales,0.47
+Cuánto tiempo tarda en llegar mi producto?,fuera_de_alcance,formulario_companeros,consultar_precio_categoria,0.45
+horario de menor afluencia.,fuera_de_alcance,formulario_companeros,fuera_de_alcance,0.56
+Hay forma de pedir en línea y hacer pickup?,fuera_de_alcance,formulario_companeros,consultar_categorias,0.47
